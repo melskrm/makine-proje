@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+emissions.csv
+*.rda
+kod.py
+Ucus_Proje_Notlari.txt
+grafik yorum.docx
+.env
